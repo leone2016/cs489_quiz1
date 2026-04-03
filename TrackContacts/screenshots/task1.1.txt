@@ -1,0 +1,9 @@
+Functional Requirements for TrackContacts Application
+
+1. Add Contact: The system shall allow users to add new contacts, including their first name, last name, company, job title, phone numbers (with labels), and email addresses (with labels).
+2. Update Contact: The system shall allow users to modify the details of an existing contact.
+3. Delete Contact: The system shall allow users to remove an existing contact from the system.
+4. Search Contacts: The system shall allow users to search for specific contacts within the application.
+5. Merge Contacts: The system shall provide the ability to merge duplicate contacts into a single contact record.
+6. Display Contacts: The system shall allow users to view a list of all contacts.
+7. Formatted Output: The system shall be able to output contact data to the console in JSON format, sorted in ascending order by Last Name.
